@@ -1,0 +1,2211 @@
+{
+  "movements": [
+    {
+      "arts": [
+        "bjj",
+        "wrestling"
+      ],
+      "at_range": [
+        "striking"
+      ],
+      "becomes": [],
+      "body": "Low quadruped crawl used as a locomotion drill for hip and spine mobility, part of the Walk Hop Crawl Lunge flow.",
+      "builds_on": [],
+      "instructor": "Zack Zweifel, M.S., CSCS",
+      "key": "gator-crawl",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "locomotion",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "I use the gator crawl for hip and spine mobility",
+      "role": "footwork",
+      "sets_up": [],
+      "shares_mechanic": [],
+      "source_url": "https://facebook.com/reel/1146431271283884/",
+      "status": "new",
+      "title": "Gator Crawl",
+      "translates_to": [],
+      "sources": [
+        "facebook"
+      ]
+    },
+    {
+      "arts": [
+        "bjj",
+        "wrestling"
+      ],
+      "at_range": [
+        "striking"
+      ],
+      "becomes": [],
+      "body": "Quadruped crawl variant used as a locomotion drill for upper-body and wrist loading, part of the Walk Hop Crawl Lunge flow.",
+      "builds_on": [],
+      "instructor": "Zack Zweifel, M.S., CSCS",
+      "key": "tiger-crawl",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "locomotion",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "the tiger crawl for upper-body and wrist",
+      "role": "footwork",
+      "sets_up": [],
+      "shares_mechanic": [
+        "gator-crawl"
+      ],
+      "source_url": "https://facebook.com/reel/1146431271283884/",
+      "status": "new",
+      "title": "Tiger Crawl",
+      "translates_to": [],
+      "sources": [
+        "facebook"
+      ]
+    },
+    {
+      "key": "ghost-escape",
+      "title": "Ghost Escape",
+      "role": "escape",
+      "mechanic": "hip-escape",
+      "arts": [
+        "bjj"
+      ],
+      "body": "Ghost escape from bottom side control: slip the bottom arm between you and your opponent, then maneuver it around to a D'Arce choke \u2014 or swim the top arm over the head for a guillotine.",
+      "opens_from": [
+        "side-control"
+      ],
+      "leads_to": [],
+      "at_range": [
+        "ground"
+      ],
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [
+        "elbow-escape"
+      ],
+      "builds_on": [],
+      "sets_up": [
+        "darce-choke",
+        "guillotine"
+      ],
+      "source_url": "https://www.instagram.com/p/C6e-xQSpfI_/",
+      "quote": "Ghost escape is a good option from bottom side control when you can get your bottom arm between you and your opponent. Even better when you can maneuver it around to a D'Arce choke with the right timing.",
+      "instructor": "thebjjjournals",
+      "status": "new",
+      "sources": [
+        "instagram",
+        "youtube"
+      ],
+      "also_in": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "japanese-necktie",
+      "title": "Japanese Necktie",
+      "role": "submission",
+      "mechanic": "front-choke",
+      "arts": [
+        "bjj"
+      ],
+      "body": "Fallback when the D'Arce arm won't thread deep enough: hit it from half guard, keep the opponent's leg hooked so he can't escape, and compress his head with your chest while digging the grip deep into his neck \u2014 a guillotine-like finish.",
+      "opens_from": [
+        "half-guard"
+      ],
+      "leads_to": [],
+      "at_range": [
+        "ground"
+      ],
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [
+        "darce-choke",
+        "guillotine"
+      ],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.instagram.com/reel/Cnl7fyTIEiG/",
+      "quote": "In case you can't get your arm through deep enough for a D'arce Choke there's still the Japanese Necktie to save the day. You can hit this from half guard like you would with a D'arce.",
+      "instructor": "azigarami",
+      "status": "new",
+      "sources": [
+        "instagram"
+      ]
+    },
+    {
+      "key": "darce-choke",
+      "title": "D'Arce Choke",
+      "role": "submission",
+      "mechanic": "front-choke",
+      "arts": [
+        "bjj"
+      ],
+      "body": "D'Arce choke from half guard: thread the arm deep through; if it won't go deep enough, the Japanese Necktie is the fallback.",
+      "opens_from": [
+        "half-guard"
+      ],
+      "leads_to": [],
+      "at_range": [
+        "ground"
+      ],
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [
+        "japanese-necktie",
+        "guillotine"
+      ],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.instagram.com/reel/Cnl7fyTIEiG/",
+      "quote": "In case you can't get your arm through deep enough for a D'arce Choke there's still the Japanese Necktie to save the day. You can hit this from half guard like you would with a D'arce.",
+      "instructor": "azigarami",
+      "status": "new",
+      "sources": [
+        "instagram",
+        "youtube"
+      ],
+      "also_in": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "collar-drag",
+      "title": "Collar Drag",
+      "role": "grip",
+      "mechanic": "head-control",
+      "arts": [
+        "bjj"
+      ],
+      "body": "Collar drag as a counter to the double-pants Toreando pass: drag the collar to break the pass.",
+      "opens_from": [
+        "open-guard"
+      ],
+      "leads_to": [],
+      "at_range": [
+        "ground"
+      ],
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [
+        "collar-tie"
+      ],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.instagram.com/reel/CnIQEaEOnvb/",
+      "quote": "Collar drag counter to double pants Toreando Pass",
+      "instructor": "dubious_dom",
+      "status": "new",
+      "sources": [
+        "instagram"
+      ]
+    },
+    {
+      "key": "toreando-pass",
+      "title": "Toreando Pass (Bullfighter)",
+      "role": "pass",
+      "mechanic": "pass",
+      "arts": [
+        "bjj"
+      ],
+      "body": "Toreando (bullfighter) pass with double pants grips \u2014 the pass the collar drag counters. Landing position not stated in the item, so leads_to is left empty.",
+      "opens_from": [
+        "open-guard"
+      ],
+      "leads_to": [],
+      "at_range": [
+        "ground"
+      ],
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.instagram.com/reel/CnIQEaEOnvb/",
+      "quote": "Collar drag counter to double pants Toreando Pass",
+      "instructor": "dubious_dom",
+      "status": "new",
+      "sources": [
+        "instagram"
+      ]
+    },
+    {
+      "key": "guard-pull-intercept",
+      "title": "Guard Pull Interception",
+      "role": "entry",
+      "mechanic": "guard-pull-counter",
+      "arts": [
+        "bjj"
+      ],
+      "body": "Lucas Barbosa's guard pull interception: counter the guard puller, shown first in competition footage, then drilled in a home gym with grip and body mechanics plus a solo shadow drill.",
+      "opens_from": [
+        "standing"
+      ],
+      "leads_to": [],
+      "at_range": [
+        "striking"
+      ],
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.instagram.com/reel/C35dcAnrbkY/",
+      "quote": "@lucasbarbosajj showing a masterclass guard pull interception",
+      "instructor": "lucasbarbosajj",
+      "status": "new",
+      "sources": [
+        "instagram"
+      ]
+    },
+    {
+      "key": "armbar-from-guard",
+      "title": "Armbar from Guard",
+      "role": "submission",
+      "mechanic": "arm-isolation",
+      "arts": [
+        "bjj",
+        "sambo"
+      ],
+      "body": "Armbar drill (windshield wiper and far-side work with a tight bail-out to continue the infinity drill) \u2014 a drill for keeping the armbar from being defended. Position in the video is not pinned down in the caption, so edge lists are left empty.",
+      "opens_from": [],
+      "leads_to": [],
+      "at_range": [
+        "ground"
+      ],
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.instagram.com/p/CTnPNKjD3uh/",
+      "quote": "Awesome armbar drill from @black_belt_randy ... Windshield wiper and far side...and a tight bail out to continue the infinity drill.",
+      "instructor": "black_belt_randy",
+      "status": "existing",
+      "sources": [
+        "instagram",
+        "youtube"
+      ],
+      "also_in": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "rear-naked-choke",
+      "title": "Rear Naked Choke",
+      "role": "submission",
+      "mechanic": "rear-choke",
+      "arts": [
+        "bjj",
+        "judo",
+        "sambo"
+      ],
+      "body": "Rear naked choke as a fight-breaker, taught by Matt Arroyo: get behind the aggressor, set the foot near the knee pit, apply the choke with body mechanics that prevent being flipped, walk backwards under pressure; unconsciousness in about six seconds \u2014 then catch the person and lay them down gently rather than letting the head hit the floor. Technique identified from the video via media-understanding; the caption itself names no technique.",
+      "opens_from": [],
+      "leads_to": [],
+      "at_range": [
+        "ground"
+      ],
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.instagram.com/reel/CzsHuNuM8L1/",
+      "quote": "EVERYONE needs to know this move. Stay safe!",
+      "instructor": "mattarroyomma",
+      "status": "existing",
+      "sources": [
+        "instagram",
+        "youtube"
+      ],
+      "also_in": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A standing backward somersault: explosive vertical jump with arms locked overhead, tight tuck to speed rotation, then opening out for a controlled landing.",
+      "builds_on": [],
+      "instructor": "Alex (Calisthenicmovement)",
+      "key": "backflip",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "aerial-rotation",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "you have to jump up explosively pull your arms up until the locking position keep your pelvis backwards tuck your knees wait a bit and straighten your whole body to finish with the controlled landing",
+      "role": "entry",
+      "sets_up": [
+        "flash-kick"
+      ],
+      "shares_mechanic": [
+        "gainer",
+        "flash-kick"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=AIFGFiUeqek",
+      "status": "new",
+      "title": "Backflip (Back Tuck)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A horizontal spinning jump from the butterfly-kick setup: U-dip swoop, drive the back heel, chest and arms up together, twist once with a straight aligned body, and land on the takeoff foot.",
+      "builds_on": [],
+      "instructor": "Thomas Tapp (TappBrothers)",
+      "key": "butterfly-twist",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "aerial-rotation",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "we're going to be lifting with our heel our heel is going to be driving up our chest is going to be driving up and our arms are going to be driving up at the same time",
+      "role": "entry",
+      "sets_up": [],
+      "shares_mechanic": [
+        "aerial-twist"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=6DrUgBotaCQ",
+      "status": "new",
+      "title": "Butterfly Twist (B-Twist)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A forward aerial (Webster-style takeoff) with a full twist added, built up gradually from a quarter-turn by turning the hips more each rep and pulling the arms across a tensed core.",
+      "builds_on": [],
+      "instructor": "Plan Zero",
+      "key": "aerial-twist",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "aerial-rotation",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "the secret from turning your Webster into a twist is just gradually building up how much you twist each time",
+      "role": "entry",
+      "sets_up": [],
+      "shares_mechanic": [
+        "butterfly-twist"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=kwE_CPll3H0",
+      "status": "new",
+      "title": "Aerial Twist (A-Twist)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "muay-thai",
+        "boxing"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A defensive slip against an incoming punch: shift weight to the rear foot, rotate the body back while raising the lead arm like combing hair, tuck the chin into the shoulder, then pivot back with a cross counter.",
+      "builds_on": [],
+      "instructor": "Mike (Muay Thai champion, via TappBrothers)",
+      "key": "slip",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "head-movement",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "you're gonna transfer your weight on your back foot rotating back and you're gonna shoot your arm up like you're combing your hair but what you're gonna do is tuck your chin down right into your shoulder here protecting your chin",
+      "role": "defense",
+      "sets_up": [
+        "cross"
+      ],
+      "shares_mechanic": [],
+      "source_url": "https://www.youtube.com/watch?v=1Vt_MxVHQN4",
+      "status": "new",
+      "title": "Slip (Chin-Tuck Counter)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "muay-thai",
+        "boxing"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A rear-hand straight punch thrown as the counter after slipping an incoming punch, pivoting the body back into the shot and aiming at the attacker's chin.",
+      "builds_on": [],
+      "instructor": "Mike (Muay Thai champion, via TappBrothers)",
+      "key": "cross",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "linear-punch",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "when you turn back I'm actually winding up my right hand so you're gonna turn it back as he punches and even have to turn and come here with the cross",
+      "role": "strike",
+      "sets_up": [],
+      "shares_mechanic": [],
+      "source_url": "https://www.youtube.com/watch?v=1Vt_MxVHQN4",
+      "status": "existing",
+      "title": "Cross",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A forward-moving backward flip from a J-step: step forward and out to the side, swing the leg high, lean back and look over the head, jumping and rotating backward while travelling forward.",
+      "builds_on": [],
+      "instructor": "Plan Zero",
+      "key": "gainer",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "aerial-rotation",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "you're gonna step forwards and out to the side onto your right leg arms back and we're gonna jump from this position turn about 90 degrees",
+      "role": "entry",
+      "sets_up": [],
+      "shares_mechanic": [
+        "backflip"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=DU0zx8X9-KM",
+      "status": "new",
+      "title": "Gainer",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "boxing"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A lead hook thrown by rotating the body rather than leaning: weight loads on the front foot, then shifts back to the rear foot as the hip, foot and torso turn with the arm held at a 90-degree angle.",
+      "builds_on": [],
+      "instructor": "hard2hurt",
+      "key": "pivot-hook",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "circular-punch",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "we're gonna shift our weight from our front foot to our back foot weights forward on the front foot to load weight shifts back to the back foot to fire",
+      "role": "strike",
+      "sets_up": [],
+      "shares_mechanic": [],
+      "source_url": "https://www.youtube.com/watch?v=plzJQQcG94M",
+      "status": "existing",
+      "title": "Pivot Hook",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "tkd"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A jumping spinning kick and the foundational tricking kick: jump, spin fully around, and deliver the kick, with the chest held high to gain air time.",
+      "builds_on": [],
+      "instructor": "Grant (via The Bioneer)",
+      "key": "tornado-kick",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "circular-kick",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "tornado is one of the foundational kicks to many other jumps spinning kicks and it's really important to have it down solidly to more easily progress to high level moves",
+      "role": "strike",
+      "sets_up": [
+        "kick-540",
+        "cheat-900"
+      ],
+      "shares_mechanic": [
+        "kick-540",
+        "cheat-900"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=dDZVkb01z9c",
+      "status": "new",
+      "title": "Tornado Kick",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "tkd"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A tornado kick taken further: spin and kick, landing on the kicking leg, which demands a high and powerful tornado with the chest held high.",
+      "builds_on": [
+        "tornado-kick"
+      ],
+      "instructor": "Grant (via The Bioneer)",
+      "key": "kick-540",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "circular-kick",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "the tornado progresses nicely to a 540 kick which is like a tornado kick where you land on the kicking leg hence the need for a high and powerful tornado kick with the chest held high to gain air time",
+      "role": "strike",
+      "sets_up": [],
+      "shares_mechanic": [
+        "tornado-kick",
+        "cheat-900"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=dDZVkb01z9c",
+      "status": "new",
+      "title": "540 Kick",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "tkd"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A tornado/540 takeoff with an extra spin before the kick comes out, landing like a tornado kick.",
+      "builds_on": [
+        "tornado-kick"
+      ],
+      "instructor": "Grant (via The Bioneer)",
+      "key": "cheat-900",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "circular-kick",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "Chii 900 is the same takeoff position as a tornado kick and 540 but there's an extra spin before the kit comes out and in this one you just kick in like a tornado kick as well",
+      "role": "strike",
+      "sets_up": [],
+      "shares_mechanic": [
+        "tornado-kick",
+        "kick-540"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=dDZVkb01z9c",
+      "status": "new",
+      "title": "Cheat 900",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A layout backflip with a kick in it, best learned once comfortable with a back tuck and a layout backflip, with the kick timed late enough to be seen clearly.",
+      "builds_on": [
+        "backflip"
+      ],
+      "instructor": "Grant (via The Bioneer)",
+      "key": "flash-kick",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "aerial-rotation",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "flash kick which is basically just a lay out backflip with a kick in there made famous by Kyle from Street Fighter be comfortable with back tuck",
+      "role": "strike",
+      "sets_up": [],
+      "shares_mechanic": [
+        "backflip"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=dDZVkb01z9c",
+      "status": "new",
+      "title": "Flash Kick",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "capoeira"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A cartwheel with no hands, built on a fast and powerful cartwheel, which can be finished with a kick from the trailing leg or powered up with a spin hook kick beforehand.",
+      "builds_on": [],
+      "instructor": "Grant (via The Bioneer)",
+      "key": "aerial",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "aerial-rotation",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "aerial is basically a no handed cartwheel and the obvious prerequisite to this is a fast and powerful cartwheel",
+      "role": "entry",
+      "sets_up": [],
+      "shares_mechanic": [],
+      "source_url": "https://www.youtube.com/watch?v=dDZVkb01z9c",
+      "status": "new",
+      "title": "Aerial (No-Handed Cartwheel)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "tkd",
+        "karate"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A jumping spinning kick delivered with the outside of the foot in a crescent arc, useful as an opener for combinations of other tricking moves.",
+      "builds_on": [],
+      "instructor": "Grant (via The Bioneer)",
+      "key": "crescent-kick",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "circular-kick",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "the first move we're going to be looking at is a jump 360 Crescent kick which is quite self-explanatory you jump spin round and kick with the outside of your foot in a Crescent kick in manner",
+      "role": "strike",
+      "sets_up": [],
+      "shares_mechanic": [
+        "tornado-kick"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=dDZVkb01z9c",
+      "status": "new",
+      "title": "Jump 360 Crescent Kick",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A 540-like kick done at an inverted angle with the hips higher than the head: take off, kick, and land on the same leg.",
+      "builds_on": [],
+      "instructor": "Grant (via The Bioneer)",
+      "key": "sideswipe",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "circular-kick",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "a side swipe is very much like a fight for ticket where we take off kick then land on the same leg however it's done at an inverted angle meaning the hips are higher than the head whereas the 540 is doing more upright like a tornado kick",
+      "role": "strike",
+      "sets_up": [],
+      "shares_mechanic": [
+        "kick-540"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=dDZVkb01z9c",
+      "status": "new",
+      "title": "Sideswipe",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [],
+      "at_range": "striking",
+      "becomes": [],
+      "body": "A sideswipe-style takeoff with a hand put down while inverted to take body weight, used mainly as a transition to set up swing-through moves like a gainer or corkscrew.",
+      "builds_on": [
+        "sideswipe"
+      ],
+      "instructor": "Grant (via The Bioneer)",
+      "key": "touchdown-raiz",
+      "leads_to": [
+        "standing"
+      ],
+      "mechanic": "aerial-rotation",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "the touchdown raise or rise has the same take off as a sideswipe and is mainly used as a transition to other moves the difference is you put your hand down when inverted to take some of your body weight and create a powerful set up for swing through moves like a gainer or corkscrew",
+      "role": "entry",
+      "sets_up": [
+        "gainer"
+      ],
+      "shares_mechanic": [
+        "sideswipe"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=dDZVkb01z9c",
+      "status": "new",
+      "title": "Touchdown Raiz (TD Raiz)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "double-leg",
+      "title": "Double-Leg Takedown",
+      "role": "takedown",
+      "mechanic": "leg-attack",
+      "arts": [
+        "bjj",
+        "mma"
+      ],
+      "body": "Both legs are attacked at once to drive the opponent to the ground and remove the standing striking danger.",
+      "opens_from": [
+        "standing"
+      ],
+      "leads_to": [
+        "open-guard"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=JMrGBjDctd4",
+      "quote": "Gordon Ryan takes Bernardo down with a simple double leg takedown",
+      "instructor": "John Danaher",
+      "status": "existing",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "pressure-pass",
+      "title": "Pressure Pass",
+      "role": "pass",
+      "mechanic": "pressure-pass",
+      "arts": [
+        "bjj"
+      ],
+      "body": "The top player clears the opponent's legs and moves into a dominant upper-body pin.",
+      "opens_from": [
+        "open-guard",
+        "closed-guard"
+      ],
+      "leads_to": [
+        "side-control"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=JMrGBjDctd4",
+      "quote": "as Gordon goes in to employ a god pass he goes past his opponent's legs and goes into a dominant side position",
+      "instructor": "John Danaher",
+      "status": "existing",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "take-the-back",
+      "title": "Take the Back",
+      "role": "advance",
+      "mechanic": "back-take",
+      "arts": [
+        "bjj"
+      ],
+      "body": "Moving behind the opponent gives full attacking access while the opponent can do nothing back.",
+      "opens_from": [
+        "mount"
+      ],
+      "leads_to": [
+        "back-control"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=JMrGBjDctd4",
+      "quote": "if Bernardo reacted to the punches by wildly turning his back on his opponent we'll get to another very very dominant form of position",
+      "instructor": "John Danaher",
+      "status": "existing",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "punch-choke",
+      "title": "Punch Choke (No-Gi Ezekiel)",
+      "role": "submission",
+      "mechanic": "front-choke",
+      "arts": [
+        "bjj"
+      ],
+      "body": "A no-gi Ezekiel-style choke finished from the mount by driving the fist across the throat.",
+      "opens_from": [
+        "mount"
+      ],
+      "leads_to": [
+        "mount"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=aPs2N65qW9I",
+      "quote": "This video demonstrates a \"Punch Choke\" or nogi ezekiel variation from the mount position.",
+      "instructor": "TeachMeGrappling Coach Brian",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "jab",
+      "title": "Jab",
+      "role": "strike",
+      "mechanic": "linear-punch",
+      "arts": [
+        "karate",
+        "mma",
+        "boxing"
+      ],
+      "body": "The lead-hand straight punch that sets up the rest of the combination.",
+      "opens_from": [
+        "standing"
+      ],
+      "leads_to": [
+        "standing"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=BTiuSN5OHUA",
+      "quote": "the round kick jab cross very easy",
+      "instructor": "Stephen Wonderboy Thompson",
+      "status": "existing",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "roundhouse",
+      "title": "Roundhouse Kick",
+      "role": "strike",
+      "mechanic": "circular-kick",
+      "arts": [
+        "karate",
+        "mma",
+        "muay-thai"
+      ],
+      "body": "A circular kick thrown lead-leg, lengthened for full extension and kept long to keep the head away from the target.",
+      "opens_from": [
+        "standing"
+      ],
+      "leads_to": [
+        "standing"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=BTiuSN5OHUA",
+      "quote": "i try to make my round kick as long as possible my head as far away from the target as possible",
+      "instructor": "Stephen Wonderboy Thompson",
+      "status": "existing",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "uppercut",
+      "title": "Uppercut",
+      "role": "strike",
+      "mechanic": "circular-punch",
+      "arts": [
+        "boxing",
+        "mma",
+        "karate"
+      ],
+      "body": "A rising punch thrown with a pivot, used to lift the opponent's head when they are pinned against the ropes or cage.",
+      "opens_from": [
+        "standing"
+      ],
+      "leads_to": [
+        "standing"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=BTiuSN5OHUA",
+      "quote": "following up uppercut good pivot on that uppercut bringing my hand back boom",
+      "instructor": "Stephen Wonderboy Thompson",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "spinning-hook-kick",
+      "title": "Spinning Hook Kick",
+      "role": "strike",
+      "mechanic": "circular-kick",
+      "arts": [
+        "karate",
+        "mma"
+      ],
+      "body": "A spinning hook kick thrown after the cross as the knockout shot when the opponent is trapped against the ropes and can only duck.",
+      "opens_from": [
+        "standing"
+      ],
+      "leads_to": [
+        "standing"
+      ],
+      "at_range": "striking",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=BTiuSN5OHUA",
+      "quote": "i'm going to throw that right hand i'm trying to knock him out but i'll knock him out with that this will be the knockout spin hook kick",
+      "instructor": "Stephen Wonderboy Thompson",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "guard-retention",
+      "title": "Guard Retention",
+      "role": "defense",
+      "mechanic": "hip-escape",
+      "arts": [
+        "bjj"
+      ],
+      "body": "The bottom player fights the passer's six requirements at each step, using frames, scissor legs and four points of connection to keep the legs between the two upper bodies.",
+      "opens_from": [
+        "open-guard",
+        "half-guard"
+      ],
+      "leads_to": [
+        "open-guard"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ce_0XT1BBQA",
+      "quote": "your job as the god retainer is to fight them on each six of each step of the way",
+      "instructor": "John Danaher",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "inside-position",
+      "title": "Inside Position",
+      "role": "grip",
+      "mechanic": "inside-tie",
+      "arts": [
+        "bjj"
+      ],
+      "body": "Getting the hands inside the passer's arms so the head and shoulders can never be crossfaced or controlled.",
+      "opens_from": [
+        "open-guard"
+      ],
+      "leads_to": [
+        "open-guard"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ce_0XT1BBQA",
+      "quote": "I hit the inside position so we never get to cross face in place",
+      "instructor": "John Danaher",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "reverse-shrimp",
+      "title": "Reverse Shrimp",
+      "role": "escape",
+      "mechanic": "hip-escape",
+      "arts": [
+        "bjj"
+      ],
+      "body": "Reaching for the floor and pulling the body around the corner to near north-south, then spinning underneath to reform the scissor legs.",
+      "opens_from": [
+        "open-guard"
+      ],
+      "leads_to": [
+        "north-south"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ce_0XT1BBQA",
+      "quote": "I'm gonna take a reverse shrimping motion I reach for the floor and I pull my body around the corner almost to a north-south position",
+      "instructor": "John Danaher",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "americana",
+      "title": "Americana / Keylock",
+      "role": "submission",
+      "mechanic": "shoulder-lock",
+      "arts": [
+        "bjj"
+      ],
+      "body": "When the opponent frames on the neck, push the arm out with the underhook, pin the wrist to the mat, grab your own wrist and rotate the grip toward the hip.",
+      "opens_from": [
+        "side-control",
+        "mount"
+      ],
+      "leads_to": [
+        "side-control",
+        "mount"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ALEeReC3u5Y",
+      "quote": "grab their wrists shove it to the mat and use your underhook to grab your own wrist to finish bring their elbow closer to their hip",
+      "instructor": "Jedi Does Jiujitsu",
+      "status": "existing",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "kimura",
+      "title": "Kimura",
+      "role": "submission",
+      "mechanic": "shoulder-lock",
+      "arts": [
+        "bjj"
+      ],
+      "body": "A figure-four shoulder lock attacked from guard or half guard when the opponent pummels an underhook, with the wrist pried to the ground and the hand rotated up like a clock hand.",
+      "opens_from": [
+        "closed-guard",
+        "half-guard"
+      ],
+      "leads_to": [
+        "side-control",
+        "north-south"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [
+        "americana",
+        "ude-garami"
+      ],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ALEeReC3u5Y",
+      "quote": "from full guard if you can make your partner touch the mat turn to your side and attack that arm",
+      "instructor": "Jedi Does Jiujitsu",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "triangle-choke",
+      "title": "Triangle Choke",
+      "role": "submission",
+      "mechanic": "front-choke",
+      "arts": [
+        "bjj"
+      ],
+      "body": "From closed guard, break the posture, shove the wrist to the chest, throw the leg over the neck, lock the figure-four with the legs and walk the shoulders back to finish.",
+      "opens_from": [
+        "closed-guard"
+      ],
+      "leads_to": [
+        "closed-guard"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ALEeReC3u5Y",
+      "quote": "from closed guard grab your partner's neck to break down their posture then shove their wrist up against their chest throw your top leg over their neck",
+      "instructor": "Jedi Does Jiujitsu",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "bow-and-arrow-choke",
+      "title": "Bow and Arrow Choke",
+      "role": "submission",
+      "mechanic": "rear-choke",
+      "arts": [
+        "bjj"
+      ],
+      "body": "From back control, grab the collar with the top arm, pull the leg in with the bottom arm, throw the legs over the shoulder and cross the ankles while keeping the shoulder behind the neck.",
+      "opens_from": [
+        "back-control"
+      ],
+      "leads_to": [
+        "back-control"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ALEeReC3u5Y",
+      "quote": "from back control grab your partner's collar with your top arm with your bottom arm reach for their knee use it to bring the leg towards you",
+      "instructor": "Jedi Does Jiujitsu",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "arm-triangle-choke",
+      "title": "Arm Triangle Choke",
+      "role": "submission",
+      "mechanic": "front-choke",
+      "arts": [
+        "bjj"
+      ],
+      "body": "When the opponent frames from bottom side control, walk the elbow high with the underhook, replace the arm with the head, gable grip and squeeze the neck into the bicep.",
+      "opens_from": [
+        "side-control"
+      ],
+      "leads_to": [
+        "side-control",
+        "mount"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ALEeReC3u5Y",
+      "quote": "grab their armpit with your cross face arm and use your underhook to walk their elbow high grab their head replace their arm with your head",
+      "instructor": "Jedi Does Jiujitsu",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "achilles-lock",
+      "title": "Achilles Lock / Ashi-Hishigi",
+      "role": "submission",
+      "mechanic": "leg-lock",
+      "arts": [
+        "bjj"
+      ],
+      "body": "The straight ankle lock: grab the foot and knee, step on the hip, fall to the side, bring the hand high to the chest and hip in while looking over the shoulder.",
+      "opens_from": [
+        "open-guard"
+      ],
+      "leads_to": [
+        "open-guard"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ALEeReC3u5Y",
+      "quote": "grab your partner's foot and knee step on their hip as you fall to your side to finish bring your hand high to your chest",
+      "instructor": "Jedi Does Jiujitsu",
+      "status": "existing",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "cross-collar-choke",
+      "title": "Cross-Collar Choke (X Choke)",
+      "role": "submission",
+      "mechanic": "front-choke",
+      "arts": [
+        "bjj"
+      ],
+      "body": "From the guard, grip one collar deep, reach around the head for the other collar, then pull the elbows to the hips while driving the head into theirs.",
+      "opens_from": [
+        "closed-guard"
+      ],
+      "leads_to": [
+        "closed-guard",
+        "mount"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=ALEeReC3u5Y",
+      "quote": "from a guard grab your partner's key cross collar somewhat deeply reach around their head and make a grip on their key with your other hand",
+      "instructor": "Jedi Does Jiujitsu",
+      "status": "new",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "key": "sumi-gaeshi",
+      "title": "Sumi Gaeshi",
+      "role": "takedown",
+      "mechanic": "sacrifice",
+      "arts": [
+        "bjj",
+        "judo"
+      ],
+      "body": "From butterfly half guard, punch in an underhook and roll underneath the partner into a seated guard to sweep.",
+      "opens_from": [
+        "half-guard",
+        "butterfly-guard"
+      ],
+      "leads_to": [
+        "open-guard"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "translates_to": [],
+      "shares_mechanic": [],
+      "builds_on": [],
+      "sets_up": [],
+      "source_url": "https://www.youtube.com/watch?v=jbxv4EIcRlE",
+      "quote": "when i play with the butterfly half guard the good news number one is that your feet are protected",
+      "instructor": "Gordon Ryan",
+      "status": "existing",
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "body": "Defend unwanted attachments by deflecting reaching hands before grips set, keeping hands up like a T-rex guard and redirecting the opponent's arms away from their core.",
+      "builds_on": [],
+      "instructor": "Andrew Wiltse",
+      "key": "inside-grip-fight",
+      "leads_to": [],
+      "mechanic": "inside-tie",
+      "opens_from": [],
+      "quote": "he's reaching out i'm deflecting these around i'm actually defending the grips before they become a problem",
+      "role": "grip",
+      "sets_up": [
+        "collar-grip-break",
+        "sleeve-grip-break"
+      ],
+      "shares_mechanic": [
+        "underhook",
+        "mawashi-grip"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=jYqBEAI9mKk",
+      "status": "existing",
+      "title": "Inside Grip Fight",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "body": "Strip an established collar grip with two hands palm-to-palm, pushing directly away from the direction the opponent's fingers close while keeping constant tension on the gi so the grip never re-snaps.",
+      "builds_on": [
+        "inside-grip-fight"
+      ],
+      "instructor": "Andrew Wiltse",
+      "key": "collar-grip-break",
+      "leads_to": [],
+      "mechanic": "grip-break",
+      "opens_from": [],
+      "quote": "i need to be pushing out at angles that will strip the grip away from whatever they're grabbing",
+      "role": "defense",
+      "sets_up": [],
+      "shares_mechanic": [
+        "sleeve-grip-break"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=jYqBEAI9mKk",
+      "status": "new",
+      "title": "Collar Grip Break (Two-Hand Palm-to-Palm)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "body": "When a collar break is failing, take two hands on the opponent's sleeve high on the forearm, drive the knuckles in to weaken their fingers, load tension with the core and whole body, then break the grip.",
+      "builds_on": [
+        "collar-grip-break"
+      ],
+      "instructor": "Andrew Wiltse",
+      "key": "sleeve-grip-break",
+      "leads_to": [],
+      "mechanic": "grip-break",
+      "opens_from": [],
+      "quote": "i'm gonna grab both sides on the flat of his forearm okay i'm gonna turn my knuckles all the way in until i'm really driving the tips of my knuckles into his forearm",
+      "role": "defense",
+      "sets_up": [],
+      "shares_mechanic": [
+        "collar-grip-break"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=jYqBEAI9mKk",
+      "status": "new",
+      "title": "Two-on-Sleeve Grip Break",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "body": "From mount, post a hand to the floor, cross-face and drag the opponent's arm up with a fist under the armpit, step the knee behind the head, grab your own ankle to pummel the leg over with no space, then finish the triangle on top or by falling back.",
+      "builds_on": [],
+      "instructor": "Craig Jones",
+      "key": "triangle-choke-from-mount",
+      "leads_to": [],
+      "mechanic": "front-choke",
+      "opens_from": [
+        "mount"
+      ],
+      "quote": "we're going to set it up from the mount position right it's a very it's a very strong position it's very strong positional entry",
+      "role": "submission",
+      "sets_up": [],
+      "shares_mechanic": [
+        "guillotine"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=xnlx_hNfuZ4",
+      "status": "new",
+      "title": "Triangle Choke from Mount",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "body": "Escape a nearly finished armbar by focusing on the attacker's bottom leg instead of the conventional top leg, the opposite of the standard advice the instructor was originally taught.",
+      "builds_on": [],
+      "instructor": "Chewy (Chewjitsu)",
+      "key": "armbar-escape-bottom-leg",
+      "leads_to": [],
+      "mechanic": "hip-escape",
+      "opens_from": [],
+      "quote": "I show my favorite armbar escape in Brazilian Jiu-jitsu which focuses on the bottom leg instead of the top leg.",
+      "role": "escape",
+      "sets_up": [],
+      "shares_mechanic": [
+        "elbow-escape"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=_ntIcP_zf4s",
+      "status": "new",
+      "title": "Armbar Escape (Bottom Leg Focus)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "body": "Lying on the back, drive the hips upward onto the shoulders or neck, swaying side to side, to create space and begin an escape from underneath an opponent.",
+      "builds_on": [],
+      "instructor": "Jeff Glover",
+      "key": "bridge",
+      "leads_to": [],
+      "mechanic": "hip-escape",
+      "opens_from": [],
+      "quote": "The basic idea is to rise up to your shoulders.",
+      "role": "escape",
+      "sets_up": [
+        "elbow-escape"
+      ],
+      "shares_mechanic": [
+        "elbow-escape"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=A2TX3zuX8HM",
+      "status": "new",
+      "title": "Bridge",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj"
+      ],
+      "at_range": "ground",
+      "becomes": [],
+      "body": "With feet close to the hips and hands tucked inside, scoot the hips backward and sideways across the mat to create space and move out from underneath an opponent.",
+      "builds_on": [],
+      "instructor": "Jeff Glover",
+      "key": "hip-escape",
+      "leads_to": [],
+      "mechanic": "hip-escape",
+      "opens_from": [],
+      "quote": "This is called escaping the hips.",
+      "role": "escape",
+      "sets_up": [
+        "elbow-escape"
+      ],
+      "shares_mechanic": [
+        "bridge",
+        "elbow-escape"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=A2TX3zuX8HM",
+      "status": "new",
+      "title": "Hip Escape (Shrimp)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj",
+        "wrestling"
+      ],
+      "at_range": "clinch",
+      "becomes": [],
+      "body": "Drag the arm across to slip behind the elbows and take the back; Danaher's preferred entry into the dominant rear positions instead of shooting from neutral.",
+      "builds_on": [],
+      "instructor": "John Danaher",
+      "key": "arm-drag",
+      "leads_to": [
+        "short-offense",
+        "standing-rear-body-lock"
+      ],
+      "mechanic": "inside-tie",
+      "opens_from": [
+        "standing",
+        "collar-tie-clinch"
+      ],
+      "quote": "we'll work with drags to get to our training partner",
+      "role": "entry",
+      "sets_up": [
+        "take-the-back"
+      ],
+      "shares_mechanic": [
+        "underhook"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=-rC5-LeRu2o",
+      "status": "new",
+      "title": "Arm Drag (to the Back)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    },
+    {
+      "arts": [
+        "bjj",
+        "wrestling",
+        "judo"
+      ],
+      "at_range": "clinch",
+      "becomes": [],
+      "body": "Control one arm with both hands and come up behind it to transition into the back; a primary entry to short offense and the standing rear body lock.",
+      "builds_on": [],
+      "instructor": "John Danaher",
+      "key": "two-on-one",
+      "leads_to": [
+        "short-offense"
+      ],
+      "mechanic": "inside-tie",
+      "opens_from": [
+        "standing"
+      ],
+      "quote": "from any given two-on-one we'll work with a training partner",
+      "role": "grip",
+      "sets_up": [
+        "take-the-back"
+      ],
+      "shares_mechanic": [
+        "underhook",
+        "arm-drag"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=-rC5-LeRu2o",
+      "status": "new",
+      "title": "Two-on-One (Russian Tie)",
+      "translates_to": [],
+      "sources": [
+        "youtube"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "key": "butterfly-half-guard",
+      "title": "Butterfly Half Guard",
+      "control": "contested",
+      "permutation_of": "half-guard",
+      "arts": [
+        "bjj"
+      ],
+      "ranges": [
+        "ground"
+      ],
+      "body": "A half-guard variation with a butterfly hook inside, used to elevate the partner and enter sumi-gaeshi, X-guard or ashi-garami.",
+      "source_url": "https://www.youtube.com/watch?v=jbxv4EIcRlE",
+      "quote": "my preferred guard to play is always butterfly half guard"
+    },
+    {
+      "key": "knee-shield-half-guard",
+      "title": "Knee Shield Half Guard",
+      "control": "contested",
+      "permutation_of": "half-guard",
+      "arts": [
+        "bjj"
+      ],
+      "ranges": [
+        "ground"
+      ],
+      "body": "A half-guard variation with the knee shield frame, used to shoot into deep half guard or come up to chase the far leg and the back.",
+      "source_url": "https://www.youtube.com/watch?v=jbxv4EIcRlE",
+      "quote": "when i moved to a knee shield half guard now my game is much uh as much different from here"
+    },
+    {
+      "key": "deep-half-guard",
+      "title": "Deep Half Guard",
+      "control": "contested",
+      "permutation_of": "half-guard",
+      "arts": [
+        "bjj"
+      ],
+      "ranges": [
+        "ground"
+      ],
+      "body": "A half-guard variation played deep underneath the partner, used to chase the back, attack turtle, or enter X-guard and ashi-garami leg attacks.",
+      "source_url": "https://www.youtube.com/watch?v=jbxv4EIcRlE",
+      "quote": "when we play in a deep half guard now we have a wide variety of things that we can we can start to attack from here"
+    },
+    {
+      "key": "x-guard",
+      "title": "X-Guard",
+      "control": "contested",
+      "permutation_of": "open-guard",
+      "arts": [
+        "bjj"
+      ],
+      "ranges": [
+        "ground"
+      ],
+      "body": "An open-guard leg entanglement entered from butterfly half guard, used to sweep or enter leg-lock attacks.",
+      "source_url": "https://www.youtube.com/watch?v=jbxv4EIcRlE",
+      "quote": "most of my entrances from a butterfly half guard are going to be into x guard and ashigarami variations"
+    },
+    {
+      "key": "seated-guard",
+      "title": "Seated Guard",
+      "control": "contested",
+      "permutation_of": "open-guard",
+      "arts": [
+        "bjj"
+      ],
+      "ranges": [
+        "ground"
+      ],
+      "body": "A seated open guard played proactively to harass the feet with ashi-garami entries and create kuzushi when the opponent stalls.",
+      "source_url": "https://www.youtube.com/watch?v=jbxv4EIcRlE",
+      "quote": "i'm forced to be a proactive player and play a seated guard"
+    },
+    {
+      "arts": [
+        "bjj",
+        "wrestling",
+        "sambo",
+        "mma"
+      ],
+      "body": "Chest on the back with arms locked around the body from behind, standing. Danaher's dominant takedown position: from here takedowns come easy, with no sprawl to beat and few submissions to fear.",
+      "control": "advantage-top",
+      "key": "standing-rear-body-lock",
+      "permutation_of": null,
+      "quote": "things get so much easier when you work from positions of dominance such as a standing rear body lock",
+      "ranges": [
+        "clinch"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=-rC5-LeRu2o",
+      "title": "Standing Rear Body Lock"
+    },
+    {
+      "arts": [
+        "bjj",
+        "wrestling",
+        "sambo",
+        "mma"
+      ],
+      "body": "Chest on the training partner's back, standing, before the lock is secured. Takedowns and scoring come much easier from here than from neutral; the rear mount follows as they stand up.",
+      "control": "advantage-top",
+      "key": "short-offense",
+      "permutation_of": null,
+      "quote": "we work from a situation where you have your chest on your training partner's back and from here we find that the takedowns and the scoring of takedowns is so much easier",
+      "ranges": [
+        "clinch"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=-rC5-LeRu2o",
+      "title": "Short Offense (Chest on Back)"
+    }
+  ],
+  "skipped": [
+    {
+      "source": "facebook",
+      "item": "https://facebook.com/reel/1149222967412797/ \u2014 Atlanta Open 2025 arm-wrestling clip (Unit 2 Fitness); event footage, no named technique."
+    },
+    {
+      "source": "facebook",
+      "item": "https://facebook.com/reel/785529504487242/ \u2014 Atlanta Open 2025 BJJ competition footage (Unit 2 Fitness); no named technique or instructional content."
+    },
+    {
+      "source": "facebook",
+      "item": "https://facebook.com/100063754294968/posts/pfbid02bFygT5hTRVvUu87JsbPubmtcd9HCoSXUhvRzvSZPJVwA7D7HtKL5nmqbk5BqhDzol/ \u2014 OnlineWOD generic bodyweight WOD (push-ups, sit-ups, squats, burpees); general conditioning, no technique."
+    },
+    {
+      "source": "facebook",
+      "item": "https://facebook.com/reel/2091640291499955/ \u2014 keyword false positive ('sunchokes' matched 'choke'); food content, not martial arts."
+    },
+    {
+      "source": "facebook",
+      "item": "https://facebook.com/reel/2182577969275121/ \u2014 keyword false positive ('command' matched 'mma'); openGym workout-logger app, not martial arts."
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17932106306995527",
+        "author": "bjjee",
+        "reason": "meme ('That guy'), no technique content"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17852946894143149",
+        "author": "th.muaythai",
+        "reason": "stretching for fighters; no technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18050526787516772",
+        "author": "leonardo_baldassari",
+        "reason": "conditioning drills (Portuguese); no named technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18103670878343606",
+        "author": "steph.rose.phase6",
+        "reason": "mobility chain breakdown; not a combat movement"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18016032733930162",
+        "author": "bjjreelz",
+        "reason": "asks what drills viewers do; no technique shown or named"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17999404031156823",
+        "author": "jay.rose.phase6",
+        "reason": "3 ground-movement exercises; conditioning, not a named technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18301009210191411",
+        "author": "steph.rose.phase6",
+        "reason": "strength/mobility/agility; no technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18270263983194062",
+        "author": "steph.rose.phase6",
+        "reason": "mobility chains; no technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17981138225589397",
+        "author": "london_fitness_guy",
+        "reason": "bedtime mobility flow; not martial arts"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18011935486799509",
+        "author": "steph.rose.phase6",
+        "reason": "mobility training; not a combat movement"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18208871410216903",
+        "author": "muaythai_ofiicial",
+        "reason": "weak-feet conditioning; no technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18049348675409950",
+        "author": "dubious_dom",
+        "reason": "3 BJJ wall drills (Hip Heist Shots, Wall Inversions, Cross Pummeling); solo drills, no named combat movement"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17946754745577951",
+        "author": "coachmikebjj",
+        "reason": "capoeira account recommendation; no technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18156314308286139",
+        "author": "jiujitsuflo",
+        "reason": "rolling mobility; not a technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18258729352186275",
+        "author": "jiujitsubrasiloficial",
+        "reason": "solo training ideas (Portuguese); no named technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17961261152031010",
+        "author": "pawan_martialarts",
+        "reason": "how to tie a black belt; not a combat movement (confirmed via media-understanding)"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18331274683078628",
+        "author": "sweetsboxing",
+        "reason": "media-understanding returned empty; unusable"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17973439579643740",
+        "author": "burningtheboats",
+        "reason": "MMA interview; no technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17996499868490613",
+        "author": "fightdepartment",
+        "reason": "boxing conditioning; no technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18172935013185161",
+        "author": "bjjee",
+        "reason": "junk-food article; not martial arts"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17858660136393473",
+        "author": "angela.muaythai",
+        "reason": "muay thai meme; no technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17920528646796193",
+        "author": "leo.moves",
+        "reason": "movement flows; no named martial-arts technique"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18008855860947670",
+        "author": "leo.moves",
+        "reason": "leg exercises; conditioning"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17980178644753079",
+        "author": "leo.moves",
+        "reason": "mobility flow; not a combat movement"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17983367951541759",
+        "author": "leo.moves",
+        "reason": "book discussion; not martial arts"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18052378298530629",
+        "author": "themobilitymanual",
+        "reason": "hip/spine exercises; not martial arts"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18099952678606357",
+        "author": "themobilitymanual",
+        "reason": "morning mobility routine; not martial arts"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18108338248337758",
+        "author": "darrenliufitness",
+        "reason": "mobility; not a combat movement"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17874168008873628",
+        "author": "darrenliufitness",
+        "reason": "resistance training / longevity; not martial arts"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "17938902713755839",
+        "author": "london_fitness_guy",
+        "reason": "dumbbell circuit; not martial arts"
+      }
+    },
+    {
+      "source": "instagram",
+      "item": {
+        "media_id": "18028597132418015",
+        "author": "keanureysoto",
+        "reason": "kettlebell/landmine workout; not a combat movement"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": "Index 4 \u2014 How to Punch HARDER & Throw! Execute a Knockout Punch Correctly: unavailable, no transcript or description."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 9 \u2014 Flexible in 5 Minutes: Daily Beginner Stretching Routine!: no technique content (general flexibility routine)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 10 \u2014 Beginner Hamstring Flexibility Routine: no technique content (mobility/flexibility routine)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 12 \u2014 How to Increase Flexibility for High Kicks: no technique content (stretching routine; mentions roundhouse/side/front kicks but does not teach them)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 13 \u2014 Hamstring Intensive Stretch Routine: no technique content (stretching routine)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 14 \u2014 How to Improve Your Shadow Boxing: description only, no technique detail (chapters list head movement and form but no usable technique content)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 15 \u2014 Boxing | Training Guide | Improve Stamina: description only, no technique content (membership promo)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 18 \u2014 Fighter Core Workout: 3min Abs Routine: no technique content (core conditioning workout)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 23 \u2014 The Flow Formula - Episode 1: Simplifying Moves: not a martial-arts technique video (climbing movement: cross/step-through)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 24 \u2014 How to INSTANTLY Improve your Footwork Technique: not a martial-arts technique video (climbing footwork on footholds)."
+    },
+    {
+      "source": "youtube",
+      "item": "27 Find Your Power Percentages for Light/Hard Sparring (fightTIPS) \u2014 no technique content; sparring intensity/power drills, jab/cross/roundhouse/knees named only as examples"
+    },
+    {
+      "source": "youtube",
+      "item": "30 Ginja Ninja Hacks: grappling dummy at home (Sa'idah Durkee) \u2014 no technique content; DIY grappling dummy build from pillows/hoodie/gi"
+    },
+    {
+      "source": "youtube",
+      "item": "31 Bo Staff Spinning Tutorial 1 - Back Spin Combo (Joe S) \u2014 description only, no technique detail; description is just a subscriber request note"
+    },
+    {
+      "source": "youtube",
+      "item": "33 Full Body Mobility Workout - Animal Locomotion (Movement for Climbers) \u2014 no technique content; general mobility/animal flow exercises"
+    },
+    {
+      "source": "youtube",
+      "item": "34 Full Body Stretching Routine (Alex Crockford) \u2014 no technique content; general full-body stretching routine"
+    },
+    {
+      "source": "youtube",
+      "item": "36 Roadwork Program for Fighters (fightTIPS) \u2014 no technique content; running/sprint conditioning regimen"
+    },
+    {
+      "source": "youtube",
+      "item": "37 FREE Yoga Flow Class for Beginners | Yoga for BJJ (Yoga for BJJ) \u2014 no technique content; general yoga flow for BJJ practitioners"
+    },
+    {
+      "source": "youtube",
+      "item": "43 How to handle overwhelming aggressive pressure in grappling (Jeff Chan MMAShredded) \u2014 description only lists 9 drill names in timestamps with no technique detail to extract"
+    },
+    {
+      "source": "youtube",
+      "item": "Index 46 (Shaolin Kung Fu Yin Yang Bo Staff Form Tutorial, Master Song Kung Fu): description only, links to a Patreon tutorial with no technique detail; no matching art key for kung fu/wushu in the schema \u2014 too thin to extract."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 47 (Gordon Ryan Explains His Guard Passing System, Bernardo Faria BJJ Fanatics): description only, states only that Gordon Ryan teaches a no-gi guard passing system with no specific technique named \u2014 too thin to extract (no technique from title alone)."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 53 (The only 5 Stretches you need for Good Flexibility, MovementbyDavid): no technique content \u2014 general flexibility/mobility video."
+    },
+    {
+      "source": "youtube",
+      "item": "Index 59 (Yoga Routine For Strength & Flexibility, SaturnoMovement): no technique content \u2014 general yoga strength/flexibility routine."
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 85,
+        "reason": "no technique content \u2014 general stretching/mobility science video",
+        "title": "Stretching Protocols Are Outdated. Here's What Actually Works"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 86,
+        "reason": "no technique content \u2014 mobility/athleticism training, no martial-arts technique taught",
+        "title": "Train This to Reduce Pain and Stiffness and Unlock Youthful Athleticism!"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 91,
+        "reason": "no technique content \u2014 side-split flexibility training",
+        "title": "The Only Video You Need for Full Opening [Side Split / Spagat]"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 94,
+        "reason": "no technique content \u2014 mobility exercises, no martial-arts technique taught",
+        "title": "5 Exercises That Fix 95% Of Your Mobility Problems (Never Get Injured)"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 117,
+        "reason": "no technique content \u2014 daily mobility routine for desk sitters",
+        "title": "If You Sit All Day, Do This Daily"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 165,
+        "reason": "no technique content \u2014 bodyweight leg-strength exercises",
+        "title": "Build Unbreakable Legs | 3 Exercises, No Weights"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 184,
+        "reason": "no technique content \u2014 general movement/fitness video",
+        "title": "I'm Almost 40. I Move Better Than I Did in My 20s"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 186,
+        "reason": "description_only and too thin \u2014 description names footwork, shadow boxing and calisthenics generally with no specific technique taught or demonstrated",
+        "title": "Train Martial Arts SOLO and Build a Ripped, Athletic Physique - Full, Free Guide!"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 189,
+        "reason": "no technique content \u2014 sciatica rehab video (spinal rolling, foam rolling, rehab exercises); BJJ mentioned only as context for the injury",
+        "title": "22 Years of BJJ. One Rotation Destroyed His Back. (Sciatica)"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 190,
+        "reason": "no technique content \u2014 flexibility program; the 'bridge' discussed is a gymnastics back bridge as a mobility metric, not a BJJ bridge",
+        "title": "The Blueprint to Get Flexible Once, Forever"
+      }
+    },
+    {
+      "source": "youtube",
+      "item": {
+        "index": 199,
+        "reason": "description_only with no technique content \u2014 description is only newsletter/ebook links, no stretch or technique named",
+        "title": "Literally 5 Stretches is all you Need"
+      }
+    }
+  ],
+  "counts": {
+    "movements_total": 53,
+    "positions_total": 7,
+    "skipped_total": 69,
+    "new_movements": 40,
+    "existing_movements": 13
+  }
+}
