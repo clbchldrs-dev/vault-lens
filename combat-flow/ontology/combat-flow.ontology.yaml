@@ -1,0 +1,208 @@
+schema: "https://neo4j.com/docs/ontology-graph-spec/1.1.0/schema.json"
+id: combat-flow
+version: "4"
+name: Combat Flow
+description: >
+  Martial arts as a directed graph covering unarmed and armed systems. Six BJJ
+  fundamental positions form the basis; other positions are permutations of
+  those. Movements mutate one position into another. Cross-art TRANSLATES_TO
+  and BECOMES edges let unarmed and armed arts and skill networks be compared
+  — including the edge case where a jab (or lunge, or stick jab) becomes a grab.
+nodes:
+  art:
+    label: Art
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      family: { type: STRING }
+      armed: { type: BOOLEAN, must_exist: true }
+      spectrum: { type: FLOAT }
+      # spectrum: -1.0 pure grappling ← 0 hybrid/collapse → +1.0 pure striking
+  range:
+    label: Range
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      phase: { type: STRING, must_exist: true }
+  position:
+    label: Position
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      control: { type: STRING }
+      fundamental: { type: BOOLEAN }
+      rank: { type: INTEGER }
+      aka: { type: STRING }
+  movement:
+    label: Movement
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      role: { type: STRING }
+      mechanic: { type: STRING }
+      priority: { type: BOOLEAN }
+  profile:
+    label: Profile
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      kind: { type: STRING }
+      # kind: signature | foundational — two graphs SRS can fill and collide
+  rep_burn:
+    label: RepBurn
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      # One technique burned (WK-style) = one SRS unit; path = positions moved through
+  grip:
+    label: Grip
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+  cadence:
+    label: Cadence
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      sessions: { type: INTEGER }
+      band: { type: STRING }
+      town_tier: { type: STRING }
+      # 1 min · 2 baseline · 3 perfect · 4 stretch · 5 max · 6 too many ↔ AI Town tiers
+  game:
+    label: Game
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      source: { type: STRING }
+  sighting:
+    label: Sighting
+    properties:
+      key: { type: STRING, key: true }
+      title: { type: STRING, must_exist: true }
+      kind: { type: STRING }
+      # kind: curriculum | stated | social — social is the only kind that counts as commonness
+      source: { type: STRING }
+relationships:
+  permutation_of:
+    type: PERMUTATION_OF
+    description: Position is a named variant of one of the six fundamentals.
+    from: { node: position }
+    to: { node: position }
+  opens_from:
+    type: OPENS_FROM
+    description: Movement starts from this position (pre-mutation state).
+    from: { node: movement }
+    to: { node: position }
+  leads_to:
+    type: LEADS_TO
+    description: Movement arrives at this position (post-mutation state).
+    from: { node: movement }
+    to: { node: position }
+  transitions_to:
+    type: TRANSITIONS_TO
+    description: Positional proceed edge (advance, pass, sweep, escape).
+    from: { node: position }
+    to: { node: position }
+  becomes:
+    type: BECOMES
+    description: Movement morphs into another without reset (jab → grab).
+    from: { node: movement }
+    to: { node: movement }
+  translates_to:
+    type: TRANSLATES_TO
+    description: Same mechanic named differently across arts (osoto ↔ outside trip).
+    from: { node: movement }
+    to: { node: movement }
+  shares_mechanic:
+    type: SHARES_MECHANIC
+    description: Skill-network edge — comparable hip, grip, or entry pattern.
+    from: { node: movement }
+    to: { node: movement }
+  builds_on:
+    type: BUILDS_ON
+    description: Skill prerequisite — this movement rests on another.
+    from: { node: movement }
+    to: { node: movement }
+  sets_up:
+    type: SETS_UP
+    description: Movement creates conditions for another movement.
+    from: { node: movement }
+    to: { node: movement }
+  invites:
+    type: INVITES
+    description: >
+      High-percentage continuation — A puts the body where B from the same or
+      another discipline fires (jab invites plum invites knee).
+    from: { node: movement }
+    to: { node: movement }
+  exposes_to:
+    type: EXPOSES_TO
+    description: >
+      Vulnerability edge — attempting A under inside control / clinch opens you
+      to B (shooting low invites knees and strikes).
+    from: { node: movement }
+    to: { node: movement }
+  in_art:
+    type: IN_ART
+    description: Movement or position is practiced in this art.
+    from: { node: movement }
+    to: { node: art }
+  position_in_art:
+    type: POSITION_IN_ART
+    description: Position is used in this art's curriculum.
+    from: { node: position }
+    to: { node: art }
+  at_range:
+    type: AT_RANGE
+    description: Movement typically fires from this range.
+    from: { node: movement }
+    to: { node: range }
+  in_range:
+    type: IN_RANGE
+    description: Position lives in this fight phase.
+    from: { node: position }
+    to: { node: range }
+  practices:
+    type: PRACTICES
+    description: >
+      Profile includes this movement on its sphere grid. Each Burn of that
+      movement thickens PRACTICES (WK-style: one technique burned = one unit).
+    from: { node: profile }
+    to: { node: movement }
+  logged:
+    type: LOGGED
+    description: Profile completed a WK-style burn of this movement.
+    from: { node: profile }
+    to: { node: rep_burn }
+  of_movement:
+    type: OF_MOVEMENT
+    description: This burn is of that movement.
+    from: { node: rep_burn }
+    to: { node: movement }
+  via_position:
+    type: VIA_POSITION
+    description: >
+      Ordered positions the body moved through while executing the burned
+      technique — the path that makes the graph smarter.
+    from: { node: rep_burn }
+    to: { node: position }
+  from_grip:
+    type: FROM_GRIP
+    description: Movement often starts from this grip configuration.
+    from: { node: movement }
+    to: { node: grip }
+  of_move:
+    type: OF_MOVE
+    description: This sighting observed that movement.
+    from: { node: sighting }
+    to: { node: movement }
+  from_position:
+    type: FROM_POSITION
+    description: The position the sighting saw the movement open from.
+    from: { node: sighting }
+    to: { node: position }
+  in_game:
+    type: IN_GAME
+    description: The system or game the sighting places that move-from-position in.
+    from: { node: sighting }
+    to: { node: game }
